@@ -1,0 +1,44 @@
+# Help system config: enable/disable and icon placement per key.
+# Keys match help content keys (from markdown filenames under help/).
+# - helpEnabled: show help icon for this key
+# - helpDirection: for components only — "left" or "right" of the label/title
+#   (pages always show the icon to the right of the page title)
+help:
+  enabled: true
+  keys:
+    # Pages: icon to the right of page title
+    "pages.Subscribers":
+      helpEnabled: true
+    "pages.Plans":
+      helpEnabled: true
+    "pages.Admin":
+      helpEnabled: true
+
+    # FormSection instances: each area can have its own help and position
+    "FormSection.subscriberInfo":
+      helpEnabled: true
+      helpDirection: right
+    "FormSection.mobileDevice":
+      helpEnabled: true
+      helpDirection: right
+    "FormSection.billingAddress":
+      helpEnabled: true
+      helpDirection: right
+    "FormSection.planDetails":
+      helpEnabled: true
+      helpDirection: right
+    "FormSection.dataLimits":
+      helpEnabled: true
+      helpDirection: right
+    "FormSection.pricing":
+      helpEnabled: true
+      helpDirection: right
+    "FormSection.generalSettings":
+      helpEnabled: true
+      helpDirection: right
+    "FormSection.security":
+      helpEnabled: true
+      helpDirection: right
+    "FormSection.notificationsAlerts":
+      helpEnabled: true
+      helpDirection: right

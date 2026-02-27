@@ -1,0 +1,74 @@
+.help-viewer-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 9998;
+  background: transparent;
+}
+
+.help-viewer-popover {
+  position: fixed;
+  z-index: 9999;
+  width: 340px;
+  max-width: calc(100vw - 24px);
+  max-height: 70vh;
+  overflow: auto;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+  border: 1px solid #e5e7eb;
+  padding: 1rem 2rem 1rem 1rem;
+}
+
+.help-viewer-close {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  font-size: 1.25rem;
+  line-height: 1;
+  color: #6b7280;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.help-viewer-close:hover {
+  background: #f3f4f6;
+  color: #111827;
+}
+
+.help-viewer-content {
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: #374151;
+}
+
+.help-viewer-content h1,
+.help-viewer-content h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #111827;
+}
+
+.help-viewer-content h1:not(:first-child),
+.help-viewer-content h2:not(:first-child) {
+  margin-top: 1rem;
+}
+
+.help-viewer-content p {
+  margin: 0 0 0.5rem;
+}
+
+.help-viewer-content ul {
+  margin: 0 0 0.5rem;
+  padding-left: 1.25rem;
+}
+
+.help-viewer-content strong {
+  font-weight: 600;
+  color: #111827;
+}
